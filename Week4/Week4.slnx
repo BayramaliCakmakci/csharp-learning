@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DisposePattern/DisposePattern.csproj" />
+  <Project Path="EnumAndTuple/EnumAndTuple.csproj" />
+  <Project Path="NullableTypes/NullableTypes.csproj" />
+  <Project Path="StackAndHeap/StackAndHeap.csproj" />
+  <Project Path="StructVsClass/StructVsClass.csproj" />
+</Solution>
