@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AccessModifiers/AccessModifiers.csproj" />
+  <Project Path="ClassAndObject/ClassAndObject.csproj" />
+  <Project Path="Constructors/Constructors.csproj" />
+  <Project Path="MethodsAndProperties/MethodsAndProperties.csproj" />
+  <Project Path="Namespaces/Namespaces.csproj" />
+</Solution>
